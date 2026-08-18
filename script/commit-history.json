@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Foggi",
+    "commit": {
+      "date": "2026-08-18T14:21:47.000Z",
+      "message": "Segundo commit",
+      "url": "https://github.com/andrestorrezulloa-afk/Tarea2IngSoftware/commit/HEAD"
+    },
+    "stats": {
+      "total": 34,
+      "additions": 33,
+      "deletions": 1,
+      "date": "2026-08-18"
+    },
+    "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
